@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+
+# Hermes
+.env
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Build artifacts (if you add a build step later)
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Plugin specific
+# (keep manifest, source, and built dist for release — but not dev build folders)
