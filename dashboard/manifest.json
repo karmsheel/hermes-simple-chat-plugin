@@ -1,0 +1,14 @@
+{
+  "name": "simple-chat",
+  "label": "Chat",
+  "icon": "MessageSquare",
+  "version": "1.0.0",
+  "description": "A simple, beginner-friendly chat interface for Hermes",
+  "tab": {
+    "path": "/chat",
+    "position": "before:sessions"
+  },
+  "entry": "dist/index.js",
+  "css": "dist/style.css",
+  "api": "plugin_api.py"
+}
